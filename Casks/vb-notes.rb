@@ -1,6 +1,6 @@
 cask "vb-notes" do
-  version "0.4.27"
-  sha256 "66d966525a6cd94208e17b1e3b80c02e5384de4d4656957b89f330e061b3ba94"
+  version "0.4.28"
+  sha256 "aa51ffb429d1fb8de99a73d04e4e0248f1fc5faff9c0a137c4699a4626494414"
 
   url "https://github.com/elavneet/vbnotes.com/releases/download/v#{version}/VBNotes_#{version}_universal.dmg",
       verified: "github.com/elavneet/vbnotes.com/"
